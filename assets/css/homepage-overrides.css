@@ -429,6 +429,37 @@
   max-width: 62% !important;
 }
 
+.nts-home-wqcs-feature-button {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border: 2px solid #00a4df;
+  border-radius: 50px;
+  background: #062551;
+  box-shadow: 0 6px 18px rgba(6, 37, 81, .24);
+  color: #fff !important;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none !important;
+  text-transform: uppercase;
+  margin-top: 12px;
+  transition: background-color .2s ease, color .2s ease, transform .2s ease;
+}
+
+.nts-home-wqcs-feature-button:hover {
+  transform: translateY(-1px);
+  background: #00a4df;
+  color: #062551 !important;
+}
+
+.nts-home-wqcs-feature-button:focus-visible {
+  outline: 3px solid #ff6f00;
+  outline-offset: 3px;
+}
+
 .elementor.elementor-12324 .nts-home-hero-founder {
   position: absolute;
   z-index: 1;

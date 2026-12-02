@@ -41,6 +41,16 @@ body.nts-reference-page {
 	padding: .55rem 1.25rem;
 }
 
+.nts-faq-page .nts-topbar {
+	padding: .1rem 1rem;
+	line-height: 1.2;
+}
+
+.nts-faq-page .nts-topbar a {
+	padding: 0 .45rem;
+	line-height: 1.35;
+}
+
 .nts-topbar a {
 	display: inline-flex;
 	align-items: center;
@@ -830,8 +840,34 @@ body.nts-reference-page {
 	max-width: 660px;
 }
 
-.nts-faq-hero-button {
+.nts-faq-hero-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .75rem;
 	margin-top: 1.75rem;
+}
+
+.nts-faq-wqcs-button {
+	min-height: 50px;
+	padding: 12px 22px;
+	border: 2px solid #00a4df;
+	background: #062551;
+	box-shadow: 0 6px 18px rgba(6, 37, 81, .24);
+	color: #fff !important;
+	font-weight: 700;
+	text-transform: uppercase;
+	transition: background-color .2s ease, color .2s ease, transform .2s ease;
+}
+
+.nts-faq-wqcs-button:hover {
+	filter: none;
+	background: #00a4df;
+	color: #062551 !important;
+}
+
+.nts-faq-wqcs-button:focus-visible {
+	outline: 3px solid #ff6f00;
+	outline-offset: 3px;
 }
 
 .nts-faq-page .nts-section--paper {
@@ -1161,6 +1197,11 @@ body.nts-reference-page {
 	.nts-topbar a {
 		display: block;
 		margin: .25rem 0 0;
+	}
+
+	.nts-faq-page .nts-topbar a {
+		display: inline-flex;
+		margin: 0;
 	}
 
 	.nts-nav {
