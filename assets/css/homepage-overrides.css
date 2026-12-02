@@ -380,6 +380,7 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
+  min-height: min(68vh, 700px);
 }
 
 .elementor.elementor-12324 .hero-section > .nts-home-hero-video {
@@ -467,7 +468,7 @@
   bottom: 0;
   display: block;
   width: auto;
-  height: min(77vh, 760px);
+  height: min(68vh, 700px);
   max-width: 42%;
   object-fit: contain;
   object-position: bottom right;
@@ -479,7 +480,7 @@
 
 @media (max-width: 767px) {
   .elementor.elementor-12324 .hero-section {
-    min-height: min(720px, calc(100svh - 64px));
+    min-height: min(640px, calc(100svh - 64px));
   }
 
   .elementor.elementor-12324 .hero-section > .e-con-inner {
