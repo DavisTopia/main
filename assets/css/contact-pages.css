@@ -798,6 +798,18 @@ body.nts-reference-page {
 	isolation: isolate;
 	overflow: hidden;
 	background: var(--nts-navy);
+	padding-block: 0;
+}
+
+.nts-faq-hero-video {
+	position: absolute;
+	z-index: 0;
+	inset: 0;
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	pointer-events: none;
 }
 
 .nts-faq-hero-image {
@@ -813,7 +825,7 @@ body.nts-reference-page {
 
 .nts-faq-hero-shade {
 	position: absolute;
-	z-index: -1;
+	z-index: 1;
 	inset: 0;
 	background:
 		radial-gradient(700px 500px at 88% 100%, rgba(228, 5, 19, .18), transparent 65%),
@@ -821,8 +833,8 @@ body.nts-reference-page {
 }
 
 .nts-faq-hero-inner {
-	padding-top: clamp(2.75rem, 5vw, 4.25rem);
-	padding-bottom: clamp(2.75rem, 5vw, 4.25rem);
+	padding-top: clamp(2rem, 4vw, 3rem);
+	padding-bottom: clamp(2rem, 4vw, 3rem);
 }
 
 .nts-faq-hero .nts-eyebrow {
