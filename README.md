@@ -50,6 +50,8 @@ that host, but this requires WordPress hosting. Do not change the existing DNS
 records without confirming where the main site is hosted. The repository's
 `CNAME` currently configures `www.nashvilletaxsolutions.com` for GitHub Pages.
 
-The Contact Us form uses the existing WordPress FormCraft and reCAPTCHA
-services hosted at `nashvilletaxsolutions.com`; form submissions require that
-backend to remain available.
+The discovery-call form lets visitors choose a preferred callback date and time
+and opens a prefilled email to `info@nashvilletaxsolutions.com`. Visitors must
+send the draft from their email app. The date/time is a request, not a confirmed
+booking; the team must confirm availability. The legacy WordPress form endpoint
+is no longer available.

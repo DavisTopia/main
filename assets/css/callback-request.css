@@ -1,0 +1,126 @@
+.callback-request {
+	max-width: 720px;
+	margin: 0 auto;
+	padding: 2rem;
+	border: 1px solid #e5e7eb;
+	border-radius: 12px;
+	background: #fff;
+	box-shadow: 0 12px 32px rgb(11 29 58 / 8%);
+	color: #2c3345;
+}
+
+.callback-request h2 {
+	margin: 0 0 0.5rem;
+	color: #0b1d3a;
+	font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.callback-request__intro {
+	margin: 0 0 1.5rem;
+	color: #5b6472;
+}
+
+.callback-request__fields {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+}
+
+.callback-request__fields label {
+	display: grid;
+	gap: 0.4rem;
+	color: #2c3345;
+	font-size: 0.95rem;
+	font-weight: 600;
+}
+
+.callback-request__fields input,
+.callback-request__fields select,
+.callback-request__fields textarea {
+	box-sizing: border-box;
+	width: 100%;
+	min-height: 46px;
+	padding: 0.65rem 0.75rem;
+	border: 1px solid #acacac;
+	border-radius: 5px;
+	background: #fff;
+	color: #2c3345;
+	font: inherit;
+	font-size: 1rem;
+}
+
+.callback-request__fields textarea {
+	min-height: 110px;
+	resize: vertical;
+}
+
+.callback-request__fields input:focus,
+.callback-request__fields select:focus,
+.callback-request__fields textarea:focus {
+	border-color: #e61e2b;
+	outline: 2px solid rgb(230 30 43 / 20%);
+	outline-offset: 1px;
+}
+
+.callback-request__message {
+	grid-column: 1 / -1;
+}
+
+.callback-request__optional,
+.callback-request__timezone {
+	color: #5b6472;
+	font-size: 0.85em;
+	font-weight: 400;
+}
+
+.callback-request__privacy,
+.callback-request__fallback {
+	color: #5b6472;
+	font-size: 0.9rem;
+	line-height: 1.5;
+}
+
+.callback-request__privacy {
+	margin: 1.25rem 0;
+}
+
+.callback-request__submit {
+	min-height: 48px;
+	padding: 0.75rem 1.25rem;
+	border: 0;
+	border-radius: 5px;
+	background: #e61e2b;
+	color: #fff;
+	cursor: pointer;
+	font: inherit;
+	font-weight: 600;
+}
+
+.callback-request__submit:hover {
+	background: #ca1a25;
+}
+
+.callback-request__submit:focus-visible {
+	outline: 3px solid #0b1d3a;
+	outline-offset: 3px;
+}
+
+.callback-request__status {
+	margin: 0.75rem 0 0;
+	color: #0b1d3a;
+}
+
+.callback-request__fallback a {
+	color: #0b1d3a;
+	font-weight: 600;
+}
+
+@media (max-width: 600px) {
+	.callback-request {
+		padding: 1.25rem;
+	}
+
+	.callback-request__fields {
+		grid-template-columns: 1fr;
+	}
+}

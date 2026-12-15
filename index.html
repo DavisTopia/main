@@ -252,6 +252,7 @@ jQuery(document).ready(function($) {
 <link rel="stylesheet" href="assets/css/form_ver=1791740495.css">
 <link rel="stylesheet" href="assets/css/captcha_form_main_ver=1791740496.css">
 <link rel="stylesheet" href="assets/css/contact-pages.css">
+<link rel="stylesheet" href="assets/css/callback-request.css">
 </head>
 
 <body id="top" class="home wp-singular page-template page-template-elementor_header_footer page page-id-12324 wp-embed-responsive wp-theme-finbuzz wp-child-theme-finbuzz-child ehf-header ehf-footer ehf-template-finbuzz ehf-stylesheet-finbuzz-child sticky-header header-style-3 footer-style-1 has-topbar topbar-style-3 no-sidebar right-sidebar product-grid-view has-footer-widget elementor-default elementor-template-full-width elementor-kit-471 elementor-page elementor-page-12324">
@@ -2289,7 +2290,63 @@ Sunday: Closed </span>															</span>
 		<div class="elementor-element elementor-element-c21e7f7 e-con-full e-flex e-con e-child" data-id="c21e7f7" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
 				<div class="elementor-element elementor-element-0cf91ef elementor-widget elementor-widget-shortcode" data-id="0cf91ef" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
 					<div id="contact-form"></div>
-							<div class="elementor-shortcode"><div data-uniq='6acbcb03295e2' class='uniq-6acbcb03295e2 formcraft-css form-live align-left'><script> window.formcraftLogic = window.formcraftLogic || {}; window.formcraftLogic[2] = []; </script><div class="fc-pagination-cover fc-pagination-1">
+							<div class="elementor-shortcode">
+							<div class="callback-request">
+								<h2>Request a Discovery Call</h2>
+								<p class="callback-request__intro">Share your contact details and choose a preferred date and time for us to call.</p>
+								<form id="callback-request-form" action="mailto:info@nashvilletaxsolutions.com" method="post" enctype="text/plain">
+									<div class="callback-request__fields">
+										<label>First name
+											<input name="firstName" type="text" autocomplete="given-name" required>
+										</label>
+										<label>Last name
+											<input name="lastName" type="text" autocomplete="family-name" required>
+										</label>
+										<label>Phone
+											<input name="phone" type="tel" autocomplete="tel" required>
+										</label>
+										<label>Email
+											<input name="email" type="email" autocomplete="email" required>
+										</label>
+										<label>Solution you are looking for
+											<select name="solution" required>
+												<option value="">Choose a service</option>
+												<option>Tax Preparation</option>
+												<option>Payroll Taxes</option>
+												<option>Payment Plan with IRS</option>
+												<option>Passport Revocation</option>
+												<option>IRS Tax Lien</option>
+												<option>IRS Tax Audit</option>
+												<option>IRS Offer in Compromise</option>
+												<option>Innocent Spouse Relief</option>
+												<option>Hardship Tax Relief</option>
+												<option>Corporate Structuring</option>
+												<option>Compliance Advisory</option>
+												<option>Business Advisory</option>
+												<option>Bookkeeping Services</option>
+												<option>Back Taxes</option>
+											</select>
+										</label>
+										<label>ZIP code <span class="callback-request__optional">(optional)</span>
+											<input name="zipCode" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="10">
+										</label>
+										<label>Preferred call date
+											<input name="callDate" type="date" required>
+										</label>
+										<label>Preferred call time <span class="callback-request__timezone">(Central Time)</span>
+											<input name="callTime" type="time" min="09:00" max="16:45" step="900" required>
+										</label>
+										<label class="callback-request__message">How can we help?
+											<textarea name="message" rows="4" maxlength="1000" required></textarea>
+										</label>
+									</div>
+									<p class="callback-request__privacy">Submitting opens a prefilled email draft. Please press Send in your email app. Do not include Social Security numbers or other sensitive tax identifiers. This is a callback request, not a confirmed appointment; our team will contact you to confirm availability.</p>
+									<button class="callback-request__submit" type="submit">Submit</button>
+									<p class="callback-request__status" role="status" aria-live="polite"></p>
+								</form>
+								<p class="callback-request__fallback">If your email app does not open, email <a href="mailto:info@nashvilletaxsolutions.com">info@nashvilletaxsolutions.com</a>.</p>
+							</div>
+							<div data-uniq='6acbcb03295e2' class='uniq-6acbcb03295e2 formcraft-css form-live align-left' style="display:none"><script> window.formcraftLogic = window.formcraftLogic || {}; window.formcraftLogic[2] = []; </script><div class="fc-pagination-cover fc-pagination-1">
 				<div class="fc-pagination width-100">
 					<!-- ngRepeat: page in Builder.FormElements track by $index --><div class="pagination-trigger " data-index="0">
 						<span class="page-number"><span >1</span></span>
@@ -3130,5 +3187,6 @@ if(typeof mutation.addedNodes[i].getElementsByClassName!=='function'){continue}
 images=mutation.addedNodes[i].getElementsByTagName('img');is_image=mutation.addedNodes[i].tagName=="IMG";iframes=mutation.addedNodes[i].getElementsByTagName('iframe');is_iframe=mutation.addedNodes[i].tagName=="IFRAME";rocket_lazy=mutation.addedNodes[i].getElementsByClassName('rocket-lazyload');image_count+=images.length;iframe_count+=iframes.length;rocketlazy_count+=rocket_lazy.length;if(is_image){image_count+=1}
 if(is_iframe){iframe_count+=1}}});if(image_count>0||iframe_count>0||rocketlazy_count>0){lazyLoadInstance.update()}});var b=document.getElementsByTagName("body")[0];var config={childList:!0,subtree:!0};observer.observe(b,config)}},!1)</script><script data-no-minify="1" async src="https://nashvilletaxsolutions.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.5/lazyload.min.js"></script>
 		<script src="assets/js/site.js"></script>
+		<script src="assets/js/callback-request.js"></script>
 </body>
 </html> 
