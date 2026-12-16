@@ -36,22 +36,22 @@ UPLOAD_FALLBACKS = {
     "business-people-laptop-planning-while-reading-email-information-online-with-lawyer-client-men-together-meeting-discussion-with-company-wifi-internet-research-case-advice.png": "businessmen-having-discussion-digital-tablet.png",
 }
 CSS_FALLBACKS = {"widget_banner.jpg": "CTA-section-background.webp"}
-SITE_URL = "https://nashvilletaxsolutions.com"
+SITE_URL = "https://www.nashvilletaxsolutions.com"
 LEGACY_LINK_REWRITES = {
     "https://nashvilletaxsolutions.com/service-areas/fort-pierce/":
-        "https://nashvilletaxsolutions.com/contact-us/",
+        "https://www.nashvilletaxsolutions.com/contact-us/",
     "https://nashvilletaxsolutions.com/service-areas/west-palm-beach/":
-        "https://nashvilletaxsolutions.com/contact-us/",
+        "https://www.nashvilletaxsolutions.com/contact-us/",
     "https://nashvilletaxsolutions.com/service-areas/fort-pierce/enrolled-agent/":
-        "https://nashvilletaxsolutions.com/contact-us/",
+        "https://www.nashvilletaxsolutions.com/contact-us/",
     "https://nashvilletaxsolutions.com/service-areas/west-palm-beach/enrolled-agent/":
-        "https://nashvilletaxsolutions.com/contact-us/",
+        "https://www.nashvilletaxsolutions.com/contact-us/",
     "https://nashvilletaxsolutions.com/tax-resolution-services/":
-        "https://nashvilletaxsolutions.com/services/#tax-resolution",
+        "https://www.nashvilletaxsolutions.com/services/#tax-resolution",
     "https://nashvilletaxsolutions.com/business-advisory-services/":
-        "https://nashvilletaxsolutions.com/services/#business-advisory",
+        "https://www.nashvilletaxsolutions.com/services/#business-advisory",
     "https://nashvilletaxsolutions.com/contact-us/enrolled-agent/":
-        "https://nashvilletaxsolutions.com/contact-us/",
+        "https://www.nashvilletaxsolutions.com/contact-us/",
 }
 
 
