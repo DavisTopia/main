@@ -338,6 +338,7 @@ def build(output: Path) -> None:
     output.mkdir(parents=True)
 
     shutil.copy2(ROOT / "index.html", output / "index.html")
+    shutil.copy2(ROOT / "llms.txt", output / "llms.txt")
     for directory in (
         "about-us",
         "community",
@@ -384,6 +385,13 @@ def build(output: Path) -> None:
         )
         for old_url, new_url in LEGACY_LINK_REWRITES.items():
             html = html.replace(old_url, new_url)
+        html = html.replace(
+            "https://nashvilletaxsolutions.com/",
+            "https://www.nashvilletaxsolutions.com/",
+        ).replace(
+            "http://nashvilletaxsolutions.com/",
+            "https://www.nashvilletaxsolutions.com/",
+        )
         html = rewrite_html_assets(
             html,
             html_path,
