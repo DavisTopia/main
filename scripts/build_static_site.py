@@ -276,7 +276,12 @@ def rewrite_html_assets(
             url = image_match.group(0)
             token = f"__NTS_SOCIAL_IMAGE_{len(social_images)}__"
             rewrite_wp_asset(image_match)
-            social_images[token] = url
+            asset = local_asset_for_url(url, files)
+            social_images[token] = (
+                f"{SITE_URL}/web/{asset.relative_to(ASSET_SOURCE).as_posix()}"
+                if asset
+                else url
+            )
             return token
 
         return WP_ASSET_URL.sub(stash_image, match.group(0))
