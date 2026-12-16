@@ -31,6 +31,10 @@ CSS_URL = re.compile(r"url\(([^)]*)\)", re.IGNORECASE)
 WP_ASSET_URL = re.compile(
     r"https?://(?:www\.)?nashvilletaxsolutions\.com/(?:wp-content|wp-includes)/[^\s\"'<>),\\]+"
 )
+SOCIAL_IMAGE_META = re.compile(
+    r"""<meta\b(?=[^>]*(?:property|name)\s*=\s*["'](?:og:image|twitter:image)["'])[^>]*>""",
+    re.IGNORECASE,
+)
 WP_HOSTS = {"nashvilletaxsolutions.com", "www.nashvilletaxsolutions.com"}
 UPLOAD_FALLBACKS = {
     "business-people-laptop-planning-while-reading-email-information-online-with-lawyer-client-men-together-meeting-discussion-with-company-wifi-internet-research-case-advice.png": "businessmen-having-discussion-digital-tablet.png",
@@ -265,7 +269,23 @@ def rewrite_html_assets(
         missing_assets.add(filename)
         return match.group(0)
 
-    return WP_ASSET_URL.sub(rewrite_wp_asset, html)
+    social_images: dict[str, str] = {}
+
+    def preserve_social_images(match: re.Match[str]) -> str:
+        def stash_image(image_match: re.Match[str]) -> str:
+            url = image_match.group(0)
+            token = f"__NTS_SOCIAL_IMAGE_{len(social_images)}__"
+            rewrite_wp_asset(image_match)
+            social_images[token] = url
+            return token
+
+        return WP_ASSET_URL.sub(stash_image, match.group(0))
+
+    html = SOCIAL_IMAGE_META.sub(preserve_social_images, html)
+    html = WP_ASSET_URL.sub(rewrite_wp_asset, html)
+    for token, url in social_images.items():
+        html = html.replace(token, url)
+    return html
 
 
 def generate_seo_files(output: Path) -> None:
