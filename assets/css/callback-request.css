@@ -66,6 +66,24 @@
 	grid-column: 1 / -1;
 }
 
+.callback-request__call-opt-out {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.65rem;
+	margin: 1.25rem 0;
+	color: #2c3345;
+	font-size: 0.95rem;
+	line-height: 1.5;
+}
+
+.callback-request__call-opt-out input {
+	flex: 0 0 auto;
+	width: 1.1rem;
+	height: 1.1rem;
+	margin: 0.15rem 0 0;
+	accent-color: #e61e2b;
+}
+
 .callback-request__optional,
 .callback-request__timezone {
 	color: #5b6472;

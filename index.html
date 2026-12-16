@@ -2293,7 +2293,7 @@ Sunday: Closed </span>															</span>
 							<div class="elementor-shortcode">
 							<div class="callback-request">
 								<h2>Request a Discovery Call</h2>
-								<p class="callback-request__intro">Share your contact details and choose a preferred date and time for us to call.</p>
+								<p class="callback-request__intro">Share your contact details and choose a preferred date and time for us to call, or opt out of calls and request email contact instead.</p>
 								<form id="callback-request-form" action="mailto:info@nashvilletaxsolutions.com" method="post" enctype="text/plain">
 									<div class="callback-request__fields">
 										<label>First name
@@ -2302,7 +2302,7 @@ Sunday: Closed </span>															</span>
 										<label>Last name
 											<input name="lastName" type="text" autocomplete="family-name" required>
 										</label>
-										<label>Phone
+										<label>Phone <span class="callback-request__optional">(required for calls)</span>
 											<input name="phone" type="tel" autocomplete="tel" required>
 										</label>
 										<label>Email
@@ -2330,16 +2330,20 @@ Sunday: Closed </span>															</span>
 										<label>ZIP code <span class="callback-request__optional">(optional)</span>
 											<input name="zipCode" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="10">
 										</label>
-										<label>Preferred call date
+										<label>Preferred call date <span class="callback-request__optional">(required for calls)</span>
 											<input name="callDate" type="date" required>
 										</label>
-										<label>Preferred call time <span class="callback-request__timezone">(Central Time)</span>
+										<label>Preferred call time <span class="callback-request__timezone">(Central Time; required for calls)</span>
 											<input name="callTime" type="time" min="09:00" max="16:45" step="900" required>
 										</label>
 										<label class="callback-request__message">How can we help?
 											<textarea name="message" rows="4" maxlength="1000" required></textarea>
 										</label>
 									</div>
+									<label class="callback-request__call-opt-out">
+										<input name="noCalls" type="checkbox" value="yes">
+										<span>I do not want to receive phone calls. Please contact me by email instead.</span>
+									</label>
 									<p class="callback-request__privacy">Submitting opens a prefilled email draft. Please press Send in your email app. Do not include Social Security numbers or other sensitive tax identifiers. This is a callback request, not a confirmed appointment; our team will contact you to confirm availability.</p>
 									<button class="callback-request__submit" type="submit">Submit</button>
 									<p class="callback-request__status" role="status" aria-live="polite"></p>
