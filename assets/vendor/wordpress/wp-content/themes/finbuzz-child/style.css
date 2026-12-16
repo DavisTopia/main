@@ -46,8 +46,24 @@ body {
 }
 
 /* === PROCESS SECTION === */
-.solution-box-cls:hover .solution-text-cls h2 {
+.solution-box-cls:hover .solution-text-cls .elementor-heading-title {
    color: #e50c1a !important;
+}
+
+.solution-text-cls .elementor-heading-title {
+   font-family: 'Source Sans Pro', sans-serif;
+   font-weight: 700;
+}
+
+.elementor-element-5d18d96 .elementor-heading-title,
+.elementor-element-86d3545 .elementor-heading-title {
+   font-family: 'Source Sans Pro', sans-serif;
+}
+
+.testimonial-3 .testimonial-item .testimonial-content .testimonial-title {
+   font-family: 'Source Sans Pro', sans-serif;
+   line-height: 28px;
+   color: #000000;
 }
 
 /* === ICON LIST CARD === */
