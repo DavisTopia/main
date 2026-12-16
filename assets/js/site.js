@@ -9,20 +9,11 @@ const initializePageReveals = () => {
     return;
   }
 
-  const heroContent = page.querySelector(".hero-section > .e-con-inner");
   const sections = Array.from(page.children).filter(
     (element) =>
       element.matches(".e-parent, #our-team") &&
       !element.matches(".hero-section"),
   );
-
-  if (heroContent) {
-    heroContent.classList.add("page-load-reveal");
-    heroContent.querySelectorAll(".elementor-invisible").forEach((element) => {
-      element.classList.remove("elementor-invisible");
-    });
-    requestAnimationFrame(() => heroContent.classList.add("is-revealed"));
-  }
 
   const revealSection = (section) => {
     section.querySelectorAll(".elementor-invisible").forEach((element) => {
